@@ -1,0 +1,63 @@
+
+# Compiled Object Files
+*.o
+*.obj
+
+# Executable Files
+*.exe
+*.out
+*.app
+
+# Static and Dynamic Libraries
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# Debugging Files
+*.dSYM/
+*.pdb
+*.ilk
+*.map
+
+# Core Dump Files
+core
+core.*
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows System Files
+Thumbs.db
+Desktop.ini
+
+# Linux Temporary Files
+.directory
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+
+# Build Directories
+build/
+bin/
+obj/
+
+# Environment Files
+.env
+.env.*
+
+# Backup Files
+*.bak
+*.old
