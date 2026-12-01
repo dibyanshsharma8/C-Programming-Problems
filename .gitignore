@@ -61,3 +61,11 @@ obj/
 # Backup Files
 *.bak
 *.old
+
+# Compiled C executables
+*.out
+*.o
+*.exe
+
+# Output directory
+output/
