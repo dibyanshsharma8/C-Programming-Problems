@@ -69,3 +69,14 @@ obj/
 
 # Output directory
 output/
+
+# Compiled C executables
+*.out
+*.exe
+a.out
+
+# Object files
+*.o
+
+# Temporary files
+*.tmp
