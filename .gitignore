@@ -80,3 +80,18 @@ a.out
 
 # Temporary files
 *.tmp
+
+# C compiled executables
+*.out
+*.exe
+a.out
+
+# Extensionless executables in iterative exercises
+05-Iterative-Control-Statements/[0-9][0-9]-*
+!05-Iterative-Control-Statements/[0-9][0-9]-*.c
+
+# Object files
+*.o
+
+# Temporary files
+*.tmp
